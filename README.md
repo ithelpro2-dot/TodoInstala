@@ -5,6 +5,10 @@ Windows. Revisa la selección antes de pedir el permiso de administrador.
 Los programas se descargan desde las fuentes del catálogo; sus licencias
 pertenecen a cada proveedor.
 
+## Responsable del proyecto
+
+**Danny Almonte** mantiene TodoInstala y es el suscriptor de la solicitud de firma de código en Certum. Su cuenta de GitHub es [ithelpro2-dot](https://github.com/ithelpro2-dot).
+
 ## Compilar
 
 En Windows, ejecuta `powershell -NoProfile -File tools/build-installer.ps1`.
